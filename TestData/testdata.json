@@ -1,0 +1,16 @@
+
+{
+    "username":"Admin",
+    "password":"admin123",
+    "age": 34,
+    "fname":"pw",
+    "lname":"test",
+    "email":"pw.test@gmail.com",
+    "address":{
+        "house no": 23,
+        "street": ""
+
+    }
+        
+
+}
